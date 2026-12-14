@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Muhammad Sumeer 👋
 
-<!--
-**MSumeer/MSumeer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst and aspiring Data Engineer based in London, UK (First-Class BSc Computer Science, QMUL), currently on a Data Engineering secondment at **Emplifi** building production pipelines in PySpark, Databricks, and SQL. I specialize in turning messy operational and financial data into audited, automated relational models and self-hosted analytics infrastructure.
 
-Here are some ideas to get you started:
+#### Core Stack
+* **Data Engineering & Warehousing:** PostgreSQL 18, PL/pgSQL, Databricks, PySpark, ETL/ELT Design, Dimensional Modeling
+* **Analytics & Languages:** SQL, Python (Pandas, NumPy), R, Power BI, Looker Studio
+* **Infrastructure & DevOps:** Linux (Debian), Docker, Portainer, LXC, NGINX, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Projects
+* **[uk-sole-trader-inventory-ledger](https://github.com/MSumeer/uk-sole-trader-inventory-ledger)** — Audit-ready PostgreSQL 18 inventory & financial ledger with idempotent CSV-to-production ETL, UK HMRC tax-year logic (`6 Apr – 5 Apr`), and multi-year P&L reporting.
+* **[homelab-infrastructure](https://github.com/MSumeer/homelab-infrastructure)** — Self-hosted Debian Linux homelab architecture separating containerized analytics/media services (Docker/Portainer) from core network routing and DNS (LXC).
+
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/muhammadsumeer/)
