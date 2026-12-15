@@ -8,7 +8,7 @@ Data Analyst and aspiring Data Engineer based in London, UK (First-Class BSc Com
 * **Infrastructure & DevOps:** Linux (Debian), Docker, Portainer, LXC, NGINX, Git
 
 #### Featured Projects
-* **[uk-sole-trader-inventory-ledger](https://github.com/MSumeer/uk-sole-trader-inventory-ledger)** — Audit-ready PostgreSQL 18 inventory & financial ledger with idempotent CSV-to-production ETL, UK HMRC tax-year logic (`6 Apr – 5 Apr`), and multi-year P&L reporting.
-* **[homelab-infrastructure](https://github.com/MSumeer/homelab-infrastructure)** — Self-hosted Debian Linux homelab architecture separating containerized analytics/media services (Docker/Portainer) from core network routing and DNS (LXC).
+* **[inventory-etl-ledger](https://github.com/MSumeer/inventory-etl-ledger)** — Audit-ready PostgreSQL 18 inventory & financial ledger with idempotent CSV-to-production ETL, UK HMRC tax-year logic (`6 Apr – 5 Apr`), and multi-year P&L reporting.
+* **[homelab-conntainers-infrastructure](https://github.com/MSumeer/homelab-containers-infrastructure)** — Self-hosted Debian Linux homelab architecture separating containerized analytics/media services (Docker/Portainer) from core network routing and DNS (LXC).
 
 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/muhammadsumeer/)
